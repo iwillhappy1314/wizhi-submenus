@@ -4,10 +4,13 @@
 /tests
 /bin
 
+.svnignore
 .distignore
 .phpcs.xml
+.phpcs.xml.dist
 phpunit.xml.dist
 .gitignore
+.travis.yml
 composer.json
 composer.lock
 package.json
